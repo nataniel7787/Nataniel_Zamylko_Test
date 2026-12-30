@@ -10,7 +10,7 @@ app.use((req, res, next) => {
 });
 
 app.get('/', (req, res) => {
-  res.send('Serwer Express działa!');
+  res.send('Serwer Nataniel Zamyłko działa');
 });
 
 app.listen(PORT, () => {
